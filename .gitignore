@@ -1,8 +1,36 @@
+
+# Virtual environments
 .venv/
+venv/
+env/
+
+# Environment variables and secrets
 .env
-data/raw/
-data/processed/
-chroma_db/
+.env.*
+!.env.example
+
+# Dataset files
+data/raw/*
+!data/raw/.gitkeep
+
+data/processed/*
+!data/processed/.gitkeep
+
+# Python cache files
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Testing and development caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter notebook checkpoints
 .ipynb_checkpoints/
+
+# Vector database
+chroma_db/
+
+# Operating system files
+.DS_Store
+Thumbs.db
