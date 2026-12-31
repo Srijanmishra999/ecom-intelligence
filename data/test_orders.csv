@@ -1,0 +1,6 @@
+order_id,order_date,product,quantity,unit_price
+T001,2026-01-10,Keyboard,1,1000
+T001,2026-01-10,Mouse,2,500
+T002,2026-02-05,Headphones,1,2000
+T003,2026-02-20,Mouse,1,500
+T004,2026-03-15,Webcam,1,2500

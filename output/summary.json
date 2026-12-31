@@ -1,0 +1,36 @@
+{
+  "total_revenue": 50247.0,
+  "avg_order_value": 2184.65,
+  "top_products": [
+    {
+      "product": "Mechanical Keyboard",
+      "revenue": 12495.0,
+      "units_sold": 5
+    },
+    {
+      "product": "Bluetooth Headphones",
+      "revenue": 11994.0,
+      "units_sold": 6
+    },
+    {
+      "product": "Power Bank",
+      "revenue": 6495.0,
+      "units_sold": 5
+    },
+    {
+      "product": "Webcam",
+      "revenue": 5996.0,
+      "units_sold": 4
+    },
+    {
+      "product": "Wireless Mouse",
+      "revenue": 4792.0,
+      "units_sold": 8
+    }
+  ],
+  "monthly_sales": {
+    "2026-10": 11882.0,
+    "2026-11": 21479.0,
+    "2026-12": 16886.0
+  }
+}
