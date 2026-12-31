@@ -1,0 +1,11 @@
+order_id,order_date,product,quantity,unit_price
+1001,2026-12-01,Wireless Mouse,1,599.00
+1002,2026-12-02,USB-C Cable,3,149.00
+1003,2026-12-03,Gel Pen,2,12.50
+1004,2026-12-05,Mechanical Keyboard,1,2499.00
+1005,2026-12-07,Notebook,5,60.00
+1006,2026-12-10,Cable Clip,2,25.00
+1007,2026-12-12,Phone Case,2,249.50
+1008,2026-12-15,Screen Cleaning Cloth,1,45.00
+1009,2026-12-20,Bluetooth Headphones,1,1999.00
+1010,2026-12-28,Laptop Stand,1,899.00
